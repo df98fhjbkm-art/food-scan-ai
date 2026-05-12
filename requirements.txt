@@ -1,0 +1,8 @@
+streamlit
+pillow
+ultralytics
+plotly
+pandas
+numpy
+pillow-heif
+google-generativeai
